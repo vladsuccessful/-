@@ -4,6 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Владислав Ландер — бізнес-консалтинг</title>
+<meta name="description" content="Аудит бізнесу, стратегія та впровадження змін для власників. Холодний розбір бізнесу, цифр і рішень — без мотиваційних промов.">
+<link rel="canonical" href="https://kons-lander.netlify.app/">
+<meta name="theme-color" content="#0f0f0f">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:url" content="https://kons-lander.netlify.app/">
+<meta property="og:title" content="Владислав Ландер — бізнес-консалтинг">
+<meta property="og:description" content="Аудит бізнесу, стратегія та впровадження змін для власників. Холодний розбір бізнесу, цифр і рішень — без мотиваційних промов.">
+<meta property="og:image" content="https://kons-lander.netlify.app/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 
 <style>
 * {
@@ -22,11 +34,12 @@ body {
 .container {
   max-width: 1100px;
   margin: auto;
-  padding: 80px 20px;
+  padding: 40px 20px;
 }
 
 h1 {
-  font-size: 42px;
+  font-size: clamp(29px, 4.2vw, 38px);
+  line-height: 1.2;
   font-weight: 600;
   margin-bottom: 20px;
 }
@@ -42,7 +55,45 @@ p {
 }
 
 .hero {
-  margin-bottom: 100px;
+  padding-top: 90px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 32px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  border: 1px solid #555;
+  border-radius: 4px;
+  color: #e6e6e6;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+}
+
+.btn:hover {
+  border-color: #e6e6e6;
+}
+
+.btn-main,
+.contact .btn-main {
+  background: #e6e6e6;
+  border: 1px solid #e6e6e6;
+  color: #0f0f0f;
+}
+
+.btn-main:hover {
+  background: #fff;
+}
+
+a:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
 }
 
 .hero p {
@@ -54,7 +105,7 @@ p {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 30px;
-  margin-bottom: 120px;
+  scroll-margin-top: 10px;
 }
 
 .step {
@@ -72,7 +123,6 @@ p {
   display: grid;
   grid-template-columns: 280px 1fr;
   gap: 50px;
-  margin-bottom: 120px;
   align-items: center;
 }
 
@@ -88,7 +138,8 @@ p {
 
 .contact {
   background: #151515;
-  padding: 50px;
+  margin-top: 40px;
+  padding: 50px 20px;
   text-align: center;
 }
 
@@ -107,7 +158,7 @@ p {
   text-align: center;
   font-size: 13px;
   color: #777;
-  margin-top: 60px;
+  margin-top: 40px;
 }
 
 /* ссылка оферты */
@@ -121,18 +172,33 @@ p {
 }
 
 @media (max-width: 900px) {
+  .hero {
+    padding-top: 56px;
+  }
+
   .steps {
+    gap: 16px;
     grid-template-columns: 1fr;
   }
 
   .about {
     grid-template-columns: 1fr;
-    text-align: center;
+    gap: 28px;
   }
 
   .about img {
     max-width: 260px;
-    margin: auto;
+    margin: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .step {
+    padding: 22px;
+  }
+
+  .btn {
+    width: 100%;
   }
 }
 </style>
@@ -150,9 +216,14 @@ p {
     Без мотиваційних промов. Без інфоциганства.  
     Тільки холодний розбір бізнесу, цифр і рішень власника.
   </p>
+
+  <div class="actions">
+    <a class="btn btn-main" href="tel:+380677974518">Зателефонувати</a>
+    <a class="btn" href="#steps">Як я працюю</a>
+  </div>
 </div>
 
-<div class="container steps">
+<div class="container steps" id="steps">
   <div class="step">
     <h3>Крок 1. Аудит бізнесу</h3>
     <p>
@@ -202,10 +273,10 @@ p {
   </div>
 </div>
 
-<div class="container contact">
+<div class="container contact" id="contact">
   <p>
     Зв’язок напряму:<br><br>
-    📞 <a href="tel:+380677974518">+380 67 797 45 18</a>
+    <a class="btn btn-main" href="tel:+380677974518">+380 67 797 45 18</a>
   </p>
 
   <div class="footer">
